@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Toyota Camry",
+    "year": "2021",
+    "price": "GHS 185,000",
+    "image": "https://images.unsplash.com/photo-1555215695-3004980ad54f"
+  },
+  {
+    "name": "Honda CR-V",
+    "year": "2020",
+    "price": "GHS 220,000",
+    "image": "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7"
+  }
+]
